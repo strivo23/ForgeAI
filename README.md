@@ -216,8 +216,8 @@ These results were recorded in the disposable database, not in production:
 
 | Demonstration | Agent/run | Result |
 |---|---|---:|
-| Ship-Spare Procurement | Candidate v2 | 20/20 passed (100%) |
-| HR Policy Assistant | v1 | 16/20 passed (80%) |
+| Ship-Spare Procurement | Candidate v2 | 11/20 passed (55%) |
+| HR Policy Assistant | v1 | 4/20 passed (20%) |
 
 The runs completed, but the evaluation environment used stale or empty local FAISS/upload roots. Later corrected-root same-suite comparison runs were interrupted and marked incomplete, so they do not provide replacement scores. These historical results expose substantial answer-quality and citation gaps; they are not evidence that either demonstration is ready for operational use. See [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md) for timing and verification details.
 
