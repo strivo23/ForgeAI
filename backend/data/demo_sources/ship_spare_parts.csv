@@ -1,0 +1,9 @@
+sample_data,part_number,part_name,category,recorded_stock,unit_price_usd,supplier_id
+SAMPLE ONLY,SP-1001,Hydraulic pump seal,Hydraulics,18,42.50,SUP-01
+SAMPLE ONLY,SP-1002,Deck crane limit switch,Electrical,7,118.00,SUP-02
+SAMPLE ONLY,SP-1003,Main engine filter cartridge,Engine,32,26.75,SUP-01
+SAMPLE ONLY,SP-1004,Emergency bilge pump impeller,Pumps,4,215.00,SUP-03
+SAMPLE ONLY,SP-1005,Navigation light assembly,Electrical,11,89.90,SUP-02
+SAMPLE ONLY,SP-1006,Freshwater pump bearing,Pumps,0,34.25,SUP-03
+SAMPLE ONLY,SP-1007,Generator fuel injector,Engine,5,362.00,SUP-01
+SAMPLE ONLY,SP-1008,Anchor winch brake lining,Deck,9,147.50,SUP-02

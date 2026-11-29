@@ -1,0 +1,42 @@
+# ============================================================
+# ForgeAI Backend dependencies
+# ============================================================
+
+# --- Web framework / API ---
+fastapi
+uvicorn[standard]
+python-multipart
+
+# --- Config & validation ---
+pydantic
+pydantic-settings
+python-dotenv
+
+# --- Database (PostgreSQL + SQLAlchemy 2.x) ---
+SQLAlchemy
+psycopg[binary]
+
+# --- HTTP client (Ollama + tool calls + tests) ---
+httpx
+
+# --- Document processing ---
+PyMuPDF
+pandas
+python-docx
+
+# --- Embeddings & vector store (local, CPU) ---
+sentence-transformers
+faiss-cpu
+
+# --- Vector store (PostgreSQL + pgvector) ---
+pgvector
+
+# --- Database migrations ---
+alembic
+
+# --- Reporting ---
+reportlab
+
+# --- Testing (dev) ---
+pytest
+pytest-asyncio

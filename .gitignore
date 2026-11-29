@@ -1,0 +1,54 @@
+# --- Environment / secrets ---
+.env
+*.env
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+*.egg-info/
+
+# --- Application data (uploads, indexes, artifacts, logs) ---
+backend/data/
+data/
+!backend/data/
+backend/data/*
+!backend/data/demo_sources/
+!backend/data/demo_sources/**
+*.db
+*.sqlite3
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.cache/
+artifacts/
+.screenshots/.tmp/
+/Video/ForgeAI — Autonomous AI Agent Factory - Google Chrome 2026-11-29 18-10-05.mp4
+
+# --- Node / frontend ---
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
