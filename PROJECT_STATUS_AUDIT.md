@@ -2,7 +2,7 @@
 
 **Updated:** 2026-11-29
 **Scope:** Repository, implementation, recorded verification, and database safety status.
-**Source of truth:** Current source and test records. The initial read-only audit in this file's history described an earlier codebase; its descriptions of missing agent, evaluation, runtime, and frontend features are superseded by the status below.
+**Source of truth:** Current source and test records. A read-only baseline audit preceded implementation; its descriptions of missing agent, evaluation, runtime, and frontend features are superseded by the status below.
 
 ## Summary
 

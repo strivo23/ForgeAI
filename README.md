@@ -42,7 +42,7 @@ See [PROJECT_ARCHITECTURE.md](PROJECT_ARCHITECTURE.md) for workflow and storage 
 
 ## Technology stack
 
-- Frontend: React 18, Vite 6, TypeScript 5, Tailwind CSS 3, Axios, React Router, Lucide React, and Recharts (the installed chart dependency is not used throughout the UI).
+- Frontend: React 18, Vite 6, TypeScript 5, Tailwind CSS 3, Axios, React Router, and Lucide React. Recharts is declared as a dependency but is not imported by the current frontend.
 - Backend: Python 3.12, FastAPI, Pydantic, SQLAlchemy 2.x, psycopg 3, and Alembic.
 - Persistence and retrieval: PostgreSQL, Sentence Transformers (`all-MiniLM-L6-v2`, 384 dimensions), and FAISS.
 - Model runtime: Ollama; the configured default model is `llama3.2:3b`.
